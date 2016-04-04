@@ -1,0 +1,5 @@
+# Selecting a Survey
+
+To mimic the characteristics of a CF2-gal, group, or COMPOSITE survey, the radial selection function is employed. First, the survey stats method is used to fit the selection function to a histogram of the radial distribution of galaxies using a chi-squared method. The coefficients of the selection function are then stored and loaded by the survey select method. The survey select method generates a number of surveys in the following method:
+
+For each survey, an origin position (observer location - for the real surveys the origin is Earth) is selected by randomly picking a galaxy from the simulation. If this galaxy is too close to another, already existing, survey origin, it is skipped and a new location is checked. This process is repeated until the desired number of origin locations have been acquired. (The number of locations needs to be tuned based on the separation parameter, and the separation parameter needs to be chosen based on the number of overlapping galaxies between surveys so that the surveys are mostly independent of each other.) If the galaxy is too close to an edge of the simulation, it will also be skipped. 
