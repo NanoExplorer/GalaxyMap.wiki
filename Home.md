@@ -11,6 +11,7 @@ I may not get around to documenting older parts of the code such as all of galax
 Features indicated with (DOC) will likely be provided with full documentation.
 
 Galaxy.py includes several features:
+
 1. Correlation (runs spatial correlations over a box)
 2. Sample settings generation
 3. Stats makes plots of the spatial correlations with different estimators and things.
@@ -22,6 +23,7 @@ Galaxy.py includes several features:
 9. rawvcorr is nyi due to an unclear definition of the velocity correlation tensor.
 
 Other standalone files, all on this list will be documented:
+
 1. duplicateGalaxiesFix removes galaxies that are in the same position as other galaxies, leaving exactly one galaxy. This operates on millennium csv files.
 2. survey_perturb.py takes in a cf2-style data file and adds random perturbations to the distances, modifying the velocities accordingly.
 3. velocity_correlation.py is the meat of this project. It takes in cf2-style datafiles and computes the velocity correlations on them, outputting histograms of correlation as a function of correlation length, usually computed over 100 survey files. 
