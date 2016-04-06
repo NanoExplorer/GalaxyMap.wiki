@@ -6,6 +6,7 @@ The Original version of the program (on MAIN) had you specify whether you wanted
 
 The TURBOSPEED version doesn't give you many options. It automatically computes, and histograms, then it writes down all the info you need to make a plot, but doesn't actually make the plots. Making the plots should be super-easy (load data.npy, grab rows, slap into plot() function). This method does not use temp files, which means that if it explodes you've lost everything. At this point it shouldn't be exploding, but the original method is probably better for use during the debug cycle.
 
+##Detailed Description of internal components and procedures
 
 SCRIPT BODY
 
